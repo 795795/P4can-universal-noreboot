@@ -8,6 +8,8 @@ Built on the upstream [P4can-universal-unlock](https://github.com/06066060606060
 
 > ⚠️ **Hardware requirement**: **32 MB Flash REV3 boards only**. Flashing a 16 MB or REV1 board will brick it and require USB recovery.
 
+> ⚠️ **Read before use**: this firmware rewrites frames on the vehicle CAN bus and is a high-risk modification. Please read the [Disclaimer](#disclaimer) at the end of this page first.
+
 ---
 
 ## Key features
@@ -190,6 +192,40 @@ esp32:esp32:esp32p4:ChipVariant=prev3,FlashSize=32M,PartitionScheme=app3M_fat9M_
 ### Chip revision
 
 Before building, check whether your ESP32-P4 is **V1.X or V3.X** — picking the wrong one prevents the board from booting.
+
+---
+
+## Disclaimer
+
+> This project is intended for **learning, research and personal experimentation only**. Flashing, wiring and modifying a vehicle are high-risk operations — by using this firmware you confirm that you have read and accepted every clause below.
+
+**1. Use at your own risk**
+
+This firmware reads, rewrites and re-transmits frames on the vehicle CAN bus and may affect the vehicle's functions, behaviour and safety systems. All consequences — including but not limited to vehicle damage, malfunction, data loss, traffic accidents, property damage and personal injury — **are the sole responsibility of the user**. The authors and contributors accept no liability whatsoever.
+
+**2. Unlimited-range summon requires human supervision**
+
+This firmware extends summon beyond the Bluetooth / UWB range limit. During a summon the vehicle moves on its own **with nobody necessarily standing next to it**, therefore:
+
+- Only use it where you have a **clear line of sight and no obstacles**, with a person supervising the whole time.
+- The release-to-stop behaviour depends on the phone frame arriving continuously (rewriting stops after 5 s without frames) — **do not treat it as a reliable automatic brake**.
+- Never use it on public roads, in crowded areas, on slopes, next to chargers, or anywhere else that poses a safety risk.
+
+**3. Real-vehicle behaviour is not yet verified**
+
+In this release the summon and no-reboot logic was verified on a bench by injecting frames: frame contents and decision paths were confirmed, but **the transmit side never reached a physical bus, and real-vehicle CAN traffic and actual vehicle behaviour have not been verified in a car** (see [Verification status](#verification-status)). For a first installation, use a safe location and be ready to cut power at any moment.
+
+**4. Warranty and compliance**
+
+Modifying the CAN bus may **void your vehicle warranty** and may conflict with local regulations, insurance terms or the vehicle's software agreements. Check the legality in your own jurisdiction and **do not use it for any unlawful purpose**.
+
+**5. No warranty of any kind**
+
+This project is provided "**AS IS**", without any express or implied warranty, including but not limited to merchantability, fitness for a particular purpose and non-infringement. The authors make no commitment to provide technical support, ongoing maintenance or fixes.
+
+**6. Third-party code**
+
+This firmware contains code from upstream projects (see [Acknowledgements](#acknowledgements)); that code is provided by its own authors under its own terms, and the authors here make no guarantee as to its correctness or suitability.
 
 ---
 
