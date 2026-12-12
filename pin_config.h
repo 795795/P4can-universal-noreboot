@@ -1,5 +1,7 @@
 #pragma once
 // Waveshare ESP32-P4-WIFI6, P4 revision 3.2, C6 ESP-Hosted over SDIO.
+// CAN2 (CHASSIS) pinned to GPIO22/23 to match this board harness; upstream
+// v3.35.2+ defaults to GPIO50/49 for newer board revisions.
 #define CAN_BODY_TX 20
 #define CAN_BODY_RX 21
 #define CAN_CHASSIS_TX 22
@@ -13,4 +15,5 @@
 #define HOSTED_D2 16
 #define HOSTED_D3 17
 #define HOSTED_RESET 54
+//DELETE THIS FOR C5
 #define HOSTED_C6_BOOT 6

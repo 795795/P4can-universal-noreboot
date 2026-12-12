@@ -1,0 +1,19 @@
+# Arduino / ESP32 构建中间产物
+build/
+*.elf
+*.map
+*.partitions.bin
+*.bootloader.bin
+boot_app0.bin
+sdkconfig
+flash_args
+build.options.json
+
+# 台架（bench）验证工具：不属于正式固件，单独保留在本地
+firmware/bench/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+*.swp

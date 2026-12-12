@@ -831,7 +831,6 @@ body.p4-2027 .navbtn[data-page="home"]{--ico:url("data:image/svg+xml;base64,PHN2
 body.p4-2027 .navbtn[data-page="devices"]{--ico:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZD0nTTcgN2wxMCAxMC01IDRWM2w1IDRMNyAxNycgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcvPjwvc3ZnPg==")}
 body.p4-2027 .navbtn[data-page="settings"]{--ico:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PGcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjgnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTQgNy41aDguNU0xOC41IDcuNUgyME00IDE2LjVoMy41TTEzLjUgMTYuNUgyMCcvPjxjaXJjbGUgY3g9JzE1LjUnIGN5PSc3LjUnIHI9JzIuNCcvPjxjaXJjbGUgY3g9JzEwLjUnIGN5PScxNi41JyByPScyLjQnLz48L2c+PC9zdmc+")}
 body.p4-2027 .navbtn[data-page="lab"]{--ico:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PHBhdGggZD0nTTkuMiAzaDUuNk0xMC4yIDN2Ni42TDQuOSAxOC4yQTIgMiAwIDAgMCA2LjYgMjFoMTAuOGEyIDIgMCAwIDAgMS43LTIuOEwxMy44IDkuNlYzJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNycgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8+PC9zdmc+")}
-body.p4-2027 .navbtn[data-page="feifan"]{--ico:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PGc+PHJlY3QgeD0nMy42JyB5PSczLjYnIHdpZHRoPSc3LjInIGhlaWdodD0nNy4yJyByeD0nMi4yJy8+PHJlY3QgeD0nMTMuMicgeT0nMy42JyB3aWR0aD0nNy4yJyBoZWlnaHQ9JzcuMicgcng9JzIuMicvPjxyZWN0IHg9JzMuNicgeT0nMTMuMicgd2lkdGg9JzcuMicgaGVpZ2h0PSc3LjInIHJ4PScyLjInLz48cmVjdCB4PScxMy4yJyB5PScxMy4yJyB3aWR0aD0nNy4yJyBoZWlnaHQ9JzcuMicgcng9JzIuMicvPjwvZz48L3N2Zz4=")}
 body.p4-2027 .navbtn.active{
   background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(255,255,255,.5));
   color:var(--field-ink);opacity:1;
@@ -1341,7 +1340,6 @@ body.p4-2027 .quickMini.featureCard:has(input:checked) .p4HelpBtn{background:rgb
 <div class="listrow clickable" data-panel="panelR79"><div><div class="listkey">R79 Mode</div><div class="listdesc">Choose the R79 override mode and timing.</div></div><span class="chev">›</span></div>
 <div class="listrow clickable" data-panel="panelCountry" id="countryOverrideSettingsRow"><div><div class="listkey">Country / Map</div><div class="listdesc">Change country and map signals.</div></div><div class="rowRight"><span class="value" id="countryOverrideRowState">STOCK / STOCK</span><span class="chev">›</span></div></div>
 <div class="listrow clickable" data-panel="panelCanGpio" id="canGpioSettingsRow"><div><div class="listkey">CAN GPIO</div><div class="listdesc">Configure TX / RX pins · reboot to apply</div></div><span class="chev">›</span></div>
-<div class="listrow clickable" id="feifanSettingsRow"><div><div class="listkey">More features</div><div class="listdesc">Drive assist and body &amp; drivetrain extras</div></div><span class="chev">›</span></div>
 <div class="listrow"><div><div class="listkey">LAB Menu</div><div class="listdesc" id="labMenuDesc">Show experimental controls and capture tools.</div></div><label class="toggle"><input id="labMenuToggle" type="checkbox"/><span class="track"></span></label></div>
 </section>
 <div class="sectionhead dangerZoneHead" id="bannedDangerHead"><div class="sectiontitle">Banned Car <span class="statusTag">DANGER</span></div><div class="sectionnote">Already-banned vehicles only</div></div>
@@ -1370,29 +1368,6 @@ body.p4-2027 .quickMini.featureCard:has(input:checked) .p4HelpBtn{background:rgb
 </section>
 </main>
 <!--P4CAN-FEIFAN-PAGE-START-->
-<main class="page ffScope" data-page="feifan">
-<div class="pageTitle">More features</div>
-<div class="pageSub">Only what the Settings page does not already have. Every entry here rewrites or answers a real stock frame, and is transmitted over the three CAN buses only while its switch is on.</div>
-<div class="ffSrc">Open source: <a href="https://github.com/CARyanChan/P4can-universal-noreboot" target="_blank" rel="noopener noreferrer">https://github.com/CARyanChan/P4can-universal-noreboot</a></div>
-<section class="card">
-<div class="listrow"><div><div class="listkey">Firmware link</div><div class="listdesc" id="ffLinkState">Checking…</div></div><div class="rowRight"><span class="ffTag" id="ffLinkTag">LOCAL</span></div></div>
-<div class="listrow"><div><div class="listkey">CAN buses</div><div class="listdesc" id="ffCanState">Checking…</div></div><div class="rowRight"><span class="ffTag" id="ffCanTag">—</span></div></div>
-<div class="listrow"><div><div class="listkey">Reset local state</div><div class="listdesc">Clear every switch stored on this controller</div></div><div class="rowRight"><button type="button" class="ffMini" id="ffResetBtn">Reset</button></div></div>
-</section>
-<div class="sectionhead"><div class="sectiontitle">Groups</div><div class="sectionnote">3 groups</div></div>
-<section class="card">
-<div class="listrow clickable" data-panel="panelFeifanDrv"><div><div class="listkey">Drive assist</div><div class="listdesc">Scroll-wheel shift · power boost</div></div><div class="rowRight"><span class="value" data-ff-count="drv" data-ff-total="2">0/2</span><span class="chev">›</span></div></div>
-
-<div class="listrow clickable" data-panel="panelFeifanBody"><div><div class="listkey">Body &amp; drivetrain</div><div class="listdesc">Off-road · ESP · Service mode</div></div><div class="rowRight"><span class="value" data-ff-count="body" data-ff-total="3">0/3</span><span class="chev">›</span></div></div>
-
-</section>
-<div class="sectionhead"><div class="sectiontitle">Legend</div></div>
-<section class="card">
-<div class="listrow"><div><div class="listkey">P4 native</div><div class="listdesc">Sent by this firmware over the three CAN buses, no external module needed</div></div><span class="ffTag ffNative">P4 native</span></div>
-<div class="listrow"><div><div class="listkey">Evidence grade</div><div class="listdesc">A — read from the decrypted frame tables; every entry left on this page is grade A</div></div><span class="ffTag lvA">A</span></div>
-<div class="listrow"><div><div class="listkey">RAM only</div><div class="listdesc">Off again after every reboot, never written to flash</div></div><span class="ffTag">RAM</span></div>
-</section>
-</main>
 <!--P4CAN-FEIFAN-PAGE-END-->
 </div>
 <section class="panel" id="panelVisionControl"><div class="panelin"><div class="paneltop"><button aria-label="Back" class="backbtn"><svg aria-hidden="true" class="backIcon" viewbox="0 0 24 24"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button><div class="paneltitle">Settings</div></div><div class="panelHero">Visual Speed Control</div><div class="panelSub">Applies during Autopilot · default OFF</div>
@@ -1595,17 +1570,6 @@ body.p4-2027 .quickMini.featureCard:has(input:checked) .p4HelpBtn{background:rgb
 </section>
 <div class="softNote">Start each test condition immediately after pressing A–F. A = normal front view, B = short screen glance, C = sustained side look, D = look down, E = steering torque while looking away, F = front view with no intentional steering torque. All tracked IDs are observed on both physical CAN buses. Decoded interaction / hands-on / EPAS values are best-effort research fields; raw bytes plus the recorded CAN A/B and bus role are authoritative. This recorder is RX-only and never transmits CAN. Captured data clears after restart. Download it first.</div>
 </div></section>
-<!--P4CAN-FEIFAN-PANELS-START-->
-<section class="panel ffScope" id="panelFeifanDrv"><div class="panelin">
-<div class="paneltop"><button aria-label="Back" class="backbtn"><svg aria-hidden="true" class="backIcon" viewbox="0 0 24 24"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button><div class="paneltitle">More features</div></div>
-<div class="panelHero">Drive assist</div>
-<div class="panelSub">Scroll-wheel shift and power boost — both rewritten from the stock frames.</div>
-
-<div class="sectionhead tight"><div class="sectiontitle">Shift &amp; power</div><div class="sectionnote">2 entries</div></div><section class="card">
-<div class="listrow"><div><div class="listkey">Scroll-wheel shift</div><div class="listdesc">0x229 · P/R/D at 8 km/h or below</div></div><div class="rowRight"><span class="ffTag lvA">A</span><span class="ffTag p4have">Existing</span></div><label class="toggle"><input id="ff_q1g" data-ff="q1g" type="checkbox"/><span class="track"></span></label></div>
-<div class="listrow"><div><div class="listkey">Power boost</div><div class="listdesc">0x334 byte0 = FF · max power + regen</div></div><div class="rowRight"><span class="ffTag lvA">A</span><span class="ffTag p4have">Existing</span></div><label class="toggle"><input id="ff_q1f" data-ff="q1f" type="checkbox"/><span class="track"></span></label></div>
-</section>
-</div></section>
 <section class="panel" id="panelFeifanLamp"><div class="panelin">
 <div class="paneltop"><button aria-label="Back" class="backbtn">‹</button><div class="paneltitle">Settings</div></div>
 <div class="panelHero">Lighting</div>
@@ -1618,21 +1582,7 @@ body.p4-2027 .quickMini.featureCard:has(input:checked) .p4HelpBtn{background:rgb
 </section>
 <div class="softNote" id="lightingStatus" role="status">Loading…</div>
 </div></section>
-<section class="panel ffScope" id="panelFeifanBody"><div class="panelin">
-<div class="paneltop"><button aria-label="Back" class="backbtn"><svg aria-hidden="true" class="backIcon" viewbox="0 0 24 24"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></button><div class="paneltitle">More features</div></div>
-<div class="panelHero">Body &amp; drivetrain</div>
-<div class="panelSub">Off-road and ESP rewrite the next stock frame; service mode sends one frame per tap.</div>
-<div class="sectionhead tight"><div class="sectiontitle">Drivetrain</div><div class="sectionnote">2 entries</div></div><section class="card">
-<div class="listrow"><div><div class="listkey">Off-road mode</div><div class="listdesc">0x2B6 = 60 00 00</div></div><div class="rowRight"><span class="ffTag lvA">A</span><span class="ffTag p4have">Existing</span></div><label class="toggle"><input id="ff_q1d" data-ff="q1d" type="checkbox"/><span class="track"></span></label></div>
-<div class="listrow"><div><div class="listkey">ESP off · drift</div><div class="listdesc">0x2B6 = 46 00 00</div></div><div class="rowRight"><span class="ffTag lvA">A</span><span class="ffTag p4have">Existing</span></div><label class="toggle"><input id="ff_q1e" data-ff="q1e" type="checkbox"/><span class="track"></span></label></div>
-
-</section>
-<div class="sectionhead tight"><div class="sectiontitle">Service</div><div class="sectionnote">1 entries</div></div><section class="card">
-<div class="listrow ffBlock"><div class="ffRowTop"><div><div class="listkey">Service mode</div><div class="listdesc">0x339 · one frame per tap, never replayed</div></div><div class="rowRight"><span class="ffTag lvA">A</span><span class="ffTag p4have">Existing</span></div></div><div class="ffGrid"><button type="button" class="ffBtn" data-ff-act="q1c" data-v="1">Enter service mode</button></div><div class="listdesc" id="ffSvcState">Not sent</div></div>
-</section>
-</div></section>
-<!--P4CAN-FEIFAN-PANELS-END-->
-<nav aria-label="Dashboard" class="bottomnav labHidden" id="bottomNav"><button class="navbtn active" data-page="home">Home</button><button class="navbtn" data-page="settings">Settings</button><button class="navbtn hiddenByProfile" data-page="lab" id="labNavBtn">LAB</button><button class="navbtn" data-page="feifan" id="feifanNavBtn">More</button></nav>
+<nav aria-label="Dashboard" class="bottomnav labHidden" id="bottomNav"><button class="navbtn active" data-page="home">Home</button><button class="navbtn" data-page="settings">Settings</button><button class="navbtn hiddenByProfile" data-page="lab" id="labNavBtn">LAB</button></nav>
 <div class="sheetback" id="sheetback"></div>
 <section class="sheet" id="actionSheet"><div class="handle"></div><div class="sheett" id="actionSheetTitle">Choose Action</div><div class="sheets" id="actionSheetSub">Select what this button gesture should do.</div><div class="actionSheetList" id="actionChoices"></div><button class="sheetCancel" id="actionCancel">Cancel</button></section>
 <div class="sheetback selectSheetBack" id="selectSheetBack"></div>
@@ -2808,7 +2758,6 @@ window.addEventListener('blur',rememberViewportScroll);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)rememberViewportScroll();else{setTimeout(restoreViewportScroll,80);forcePoll()}});
 function renderHeartbeatSnapshot(){const s=lastSys;if(!s)return;if(!$('sysHeartbeatCause'))return;$('sysHeartbeatCause').textContent=s.canTaskHeartbeatLastCauseName||'NONE';$('sysHeartbeatAge').textContent=Number(s.canTaskHeartbeatLastCause)>0?(fmtMs(s.canTaskHeartbeatLastAgeAms)+' / '+fmtMs(s.canTaskHeartbeatLastAgeBms)):'—';$('sysHeartbeatCounts').textContent=(s.canTaskHeartbeatTimeoutCountA||0)+' / '+(s.canTaskHeartbeatTimeoutCountB||0)+' / '+(s.canTaskHeartbeatTimeoutCountBoth||0)}
 setInterval(()=>{if(universalBootReady){pollTick(false);renderHeartbeatSnapshot()}},250);
-setTimeout(()=>{try{window.ffProbe&&window.ffProbe()}catch(e){}},1500);
 </script>
 
 <script>(() => {
@@ -3082,313 +3031,11 @@ setTimeout(()=>{try{window.ffProbe&&window.ffProbe()}catch(e){}},1500);
 <!--P4CAN-FEIFAN-JS-START-->
 <script>
 (function(){
-  var KEY='p4canFeifan', state={}, link='local', probing=false, canOnline=null, canRx=null;
-  var modState=null, noModule=true;
-  /* 需要 TSL 外挂模块配置块/键值的条目。没装模块时这些项锁定并标「需模块」，
-     不再假装可用、也不再触发无意义的 BLE 扫描。 */
-  /* 页面上已经只保留可落地的项，模块位域项全部移除，这里不再有「需模块」集合。 */
-  var FF_MOD={};
-  /* P4 原生项：本固件自己发 CAN 帧，不需要外挂模块。绿色标签。
-  /* P4 原生：固件自己发 CAN 帧。q1x 为 SUPER_3CAN 移植项。 */
-  var FF_NATIVE={"q1a":1,"q1b":1,"q1c":1,"q1d":1,"q1e":1,"q1f":1,"q1g":1,"eapNr":1};
-  window.FF_NATIVE_SET=FF_NATIVE; window.FF_MOD_SET=FF_MOD;
-  /* effects[id]=1 表示固件真的会把这一项落到车控路径上。
-     不在表里的项只做了持久化，界面上必须标出来，不能装作生效。 */
-  var effects={}, noteTimer=null;
-  try{state=JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){state={};}
-  if(state.eapNr===undefined)state.eapNr=1; /* 断电免重启：与固件 NVS 默认一致，默认开启 */
+  /* 灯光功能面板（首页磁贴 panelFeifanLamp）。
+     原先与「更多功能」页共处一个 IIFE；移除 More 页后独立成块，
+     只保留本页用到的两个辅助函数。 */
   function q(id){return document.getElementById(id);}
-  function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
-  function val(id){return Object.prototype.hasOwnProperty.call(state,id)?String(state[id]):null;}
-
-  function render(){
-    /* 这两处是 JS 动态写 textContent，全局词表只处理静态/新增节点，跟进不到，
-       所以直接按语言出串，别指望 DICT。 */
-    var tag=q('ffLinkTag'), st=q('ffLinkState'), zh=isZh();
-    if(tag)tag.textContent=link==='online'?(zh?'已连接':'LINKED'):(zh?'本机':'LOCAL');
-    if(st)st.textContent=link==='online'
-      ?(zh?'P4 固件在线：原生项直接发帧，设置写入 NVS':'P4 firmware online: native items transmit over CAN, settings persist in NVS')
-      :(zh?'仅存本机，固件端点未接入':'Stored on this phone, firmware endpoint absent');
-    var ct=q('ffCanTag'), cs=q('ffCanState');
-    if(ct&&cs){
-      if(link!=='online'){
-        ct.className='ffTag'; ct.textContent='—';
-        cs.textContent=zh?'固件未连接，读不到总线状态':'Needs a live firmware link to read bus state';
-      }else if(!canOnline){
-        ct.className='ffTag'; ct.textContent='—';
-        cs.textContent=zh?'固件未上报总线状态':'Firmware does not report bus state';
-      }else{
-        var names=['A','B','C'], on=0, detail=[];
-        for(var bi=0;bi<3;bi++){
-          var up=canOnline?!!canOnline[bi]:false;
-          if(up)on++;
-          detail.push(names[bi]+(up?'✓':'✕'));
-        }
-        ct.className='ffTag '+(on>=3?'ffCanOk':(on>0?'ffCanPart':'ffCanOff'));
-        ct.textContent='3CAN '+(on>=3?'OK':on+'/3');
-        cs.textContent=detail.join(' · ')+(canRx
-          ?'  ·  RX '+((canRx[0]||0)+(canRx[1]||0)+(canRx[2]||0))
-          :'');
-      }
-    }
-    document.querySelectorAll('input[data-ff]').forEach(function(el){
-      var v=val(el.dataset.ff);
-      el.checked=v==='1'||v==='true';
-    });
-    document.querySelectorAll('[data-ff-seg]').forEach(function(b){
-      b.setAttribute('aria-pressed',val(b.dataset.ffSeg)===b.dataset.v?'true':'false');
-    });
-    document.querySelectorAll('[data-ff-count]').forEach(function(el){
-      var g=el.dataset.ffCount;
-      var pid='panelFeifan'+g.charAt(0).toUpperCase()+g.slice(1);
-      var panel=q(pid),seen={},n=0;
-      if(panel)panel.querySelectorAll('[data-ff],[data-ff-seg],[data-ff-act]').forEach(function(x){
-        var id=x.dataset.ff||x.dataset.ffSeg||x.dataset.ffAct;
-        if(!id||seen[id])return;
-        /* 一次性按钮（如维护模式 q1c）没有开关状态，但它确实是一项可用条目，
-           否则分组永远显示 2/3、看起来像有一项没生效。 */
-        if(x.dataset.ffAct){seen[id]=1;n++;return;}
-        if(val(id)!=null){seen[id]=1;n++;}
-      });
-      el.textContent=n+'/'+el.dataset.ffTotal;
-    });
-    renderQuick();
-    markPending();
-    /* 统计条在文档末尾才初始化，这里广播一次让它在探活/写入/切语言后重算分档 */
-    try{dispatchEvent(new Event('ff-render'))}catch(e){}
-  }
-
-  function on_(id){return val('q.'+id)==='1';}
-  function renderQuick(){
-    /* 标签不再被 JS 改写：原来切到「Preheat on」会绕开词表变成英文。
-       开/关状态改用 active 外环 + 状态行表达。 */
-    document.querySelectorAll('[data-ff-q]').forEach(function(b){
-      if(!b.dataset.off){b.classList.remove('active');return;}
-      b.classList.toggle('active',on_(b.dataset.ffQ));
-    });
-  }
-
-  /* 按真实落地通道给每行挂标签：
-       P4 原生  = 本固件自己发 CAN 帧，绿色，可操作
-       模块     = 装了 TSL 模块且链路启用，蓝色，可操作
-       需模块   = 没装模块，琥珀色 + 锁定，不可操作
-       待固件   = 固件里有功能但本页写入通道未接，琥珀色
-     标签属于"能力说明"，即使没连上固件也显示，避免离线时看起来全都能用。 */
-  function markPending(){
-    var old=document.querySelectorAll('.ffTag.ffPending,.ffTag.ffMod,.ffTag.ffNative,.ffTag.ffNeedMod');
-    for(var i=0;i<old.length;i++)old[i].parentNode.removeChild(old[i]);
-    var zh=isZh();
-    var rows=document.querySelectorAll('.panel .listrow');
-    for(var r=0;r<rows.length;r++){
-      var row=rows[r];
-      row.classList.remove('ffNeedModRow','ffModRow');
-      var ctl=row.querySelector('[data-ff],[data-ff-seg],[data-ff-act]');
-      if(!ctl)continue;
-      var id=ctl.getAttribute('data-ff')||ctl.getAttribute('data-ff-seg')||ctl.getAttribute('data-ff-act');
-      var isNative=!!FF_NATIVE[id], isMod=!!FF_MOD[id]&&!isNative;
-      var t=null;
-      if(isNative){
-        /* 有控件的原生行只留一个绿标：静态的「已有」由这里的「P4 原生」取代，
-           避免同一行出现两个绿底标签。 */
-        var ex=row.querySelectorAll('.ffTag.p4have');
-        for(var q=0;q<ex.length;q++)ex[q].parentNode.removeChild(ex[q]);
-        t=document.createElement('span');
-        t.className='ffTag ffNative';t.textContent=zh?'P4 原生':'P4 native';
-      }else if(isMod){
-        if(noModule){
-          row.classList.add('ffNeedModRow');
-          [].slice.call(row.querySelectorAll('input,button,select')).forEach(function(el){el.disabled=true;});
-          t=document.createElement('span');
-          t.className='ffTag ffNeedMod';t.textContent=zh?'需模块':'Needs module';
-        }else{
-          row.classList.add('ffModRow');
-          /* 无模块时被置灰禁用的控件要恢复，否则装了模块也点不动 */
-          [].slice.call(row.querySelectorAll('input,button,select')).forEach(function(el){el.disabled=false;});
-          t=document.createElement('span');
-          t.className='ffTag ffMod';t.textContent=zh?'模块':'Module';
-        }
-      }else if(link==='online'&&row.querySelector('.ffTag.p4have')&&!effects[id]){
-        t=document.createElement('span');
-        t.className='ffTag ffPending';t.textContent=zh?'待固件':'Pending';
-      }
-      if(!t)continue;
-      var right=row.querySelector('.rowRight');
-      if(right)right.appendChild(t);
-      else{
-        var tg=row.querySelector('.toggle')||row.querySelector('.settingChoiceButtons');
-        if(tg)row.insertBefore(t,tg);
-      }
-    }
-  }
-
-  /* 一次写入的真实结果，3 秒后回到常规文案 */
-  function noteWrite(applied,id){
-    var st=q('ffLinkState'); if(!st)return;
-    var zh=isZh(), d=lastWrite[id];
-    if(applied){
-      st.textContent=d&&d.via==='p4-native'
-        ?(zh?'已下发到 P4 固件（原生发帧）':'Applied in P4 firmware (native CAN)')
-        :(zh?'已下发到模块':'Applied to module');
-    }else if(noModule&&FF_MOD[id]&&!FF_NATIVE[id]){
-      st.textContent=zh?'需 TSL 模块：本设备未安装，该项不可用':'Needs a TSL module: not installed, unavailable';
-    }else{
-      st.textContent=zh?'已保存 · 该项等待固件更新':'Saved · this item awaits firmware';
-    }
-    clearTimeout(noteTimer);
-    noteTimer=setTimeout(function(){render();},3200);
-  }
-
   function isZh(){try{return localStorage.getItem('p4canLang')!=='en';}catch(e){return true;}}
-
-  var qsTimer=null;
-  /* 动作型按钮原来只闪 420ms，手机上等于没反应。这里统一在快捷条下方
-     给一行可见的确认：发出去 / 只记录在本机 / 再点一次确认。 */
-  function qs(kind,act){
-    var e=q('ffQStatus');if(!e)return;
-    var key='t'+kind.charAt(0).toUpperCase()+kind.slice(1)+(isZh()?'Zh':'En');
-    var t=e.dataset[key]||'';
-    if(act)t=t.replace('{a}',act);
-    var tx=e.querySelector('.ffQSText');
-    if(tx)tx.textContent=t;
-    e.dataset.kind=kind;
-    clearTimeout(qsTimer);
-    if(kind!=='idle')qsTimer=setTimeout(function(){qs('idle');},4200);
-  }
-  function hex2(code){
-    var n=Number(code);
-    if(isNaN(n))return String(code);
-    var s=(n&0xFF).toString(16).toUpperCase();
-    return '0x'+(s.length<2?'0'+s:s);
-  }
-  function lblOf(b){var l=b.querySelector('.ffQlbl');return l?l.textContent:'';}
-
-  function sendAction(id,code){
-    if(link!=='online')return false;
-    var n=Number(code),payload={id:id};
-    if(!isNaN(n))payload.code=n; else payload.label=String(code);
-    try{
-      fetch('/api/feifan/action',{method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify(payload)}).then(function(r){
-          return r.json().then(function(d){return {ok:r.ok,d:d};});
-        }).then(function(o){
-          /* 501 = 固件没有发送通道。这里必须把"没发出去"说出来，
-             不能像以前那样默认当成已发送。 */
-          if(!o.ok)qs('pending',(o.d&&o.d.reason)||'no-vehicle-tx-path');
-        }).catch(function(){qs('pending','no-vehicle-tx-path');});
-    }catch(e){return false;}
-    return true;
-  }
-
-  /* 维护模式：官方 v3.35.0 语义 —— 一次点击只发一帧，失败不重试、不自动重放。
-     原来 sendAction 的确认写进已删除的 #ffQStatus，点了没有任何反馈，这里单独给一行状态。 */
-  function svcMsg(kind,n){
-    var e=q('ffSvcState');if(!e)return;
-    var zh=isZh();
-    var m={sent:zh?'已发送 · 请在车机屏幕确认':'Sent · confirm on the vehicle screen',
-           confirmed:zh?'车辆已进入维护模式':'Vehicle confirmed service mode',
-           gate:zh?'发送闸门关闭（USB 被动 / 总线未就绪）':'TX gate closed (USB passive or CAN not ready)',
-           fail:zh?'发送失败 · 不会自动重试':'Send failed · no automatic retry',
-           offline:zh?'未连接固件':'Firmware not reachable',
-           unsent:zh?'未发送':'Not sent'};
-    var t=m[kind]||m.unsent;
-    if(kind==='sent'&&n)e.textContent=t.replace('·',(zh?'（第 '+n+' 次）·':' #'+n+' ·'));
-    else e.textContent=t;
-  }
-  function svcRender(sc){
-    if(!sc)return;
-    if(sc.confirmed)svcMsg('confirmed');
-    else if(sc.txOk>0)svcMsg('sent',sc.txOk);
-    else svcMsg('unsent');
-  }
-  function svcSend(btn){
-    if(link!=='online'){svcMsg('offline');return;}
-    btn.disabled=true;
-    try{
-      fetch('/api/feifan/action',{method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({id:'q1c'})})
-        .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
-        .then(function(o){
-          btn.disabled=false;btn.classList.add('on');
-          setTimeout(function(){btn.classList.remove('on');},600);
-          if(o.ok){
-            svcMsg('sent');
-            /* probe() 在线时直接返回，这里单独拉一次状态刷新回读结果 */
-            fetch('/api/feifan/status',{cache:'no-store'}).then(function(r){return r.json();})
-              .then(function(d){if(d&&d.serviceConfig)svcRender(d.serviceConfig);}).catch(function(){});
-          }
-          else svcMsg((o.d&&o.d.reason)==='tx-gate-closed'?'gate':'fail');
-        })
-        .catch(function(){btn.disabled=false;svcMsg('fail');});
-    }catch(e){btn.disabled=false;svcMsg('fail');}
-  }
-
-  /* TLSSC 免重启：这一项的状态必须把「开关开了但前提没开」说清楚，
-     否则用户会以为点了没反应 —— 它自己不产生新功能，只是把缓存的
-     0x331 补丁在每次上电后提前铺上总线。 */
-  var eapTimer=null;
-  function eapNrRender(o){
-    var e=q('ffEapNrState'), tg=q('ffEapNrTag'), hs=q('homeEapNrSub'); if(!e)return;
-    var zh=isZh(), hd=q('headerEapNr'), ht=q('headerEapNrText');
-    function head(t,c){if(ht)ht.textContent=t;if(hd)hd.className='nrStat'+(c?' '+c:'');}
-    if(!o){
-      e.textContent=zh?'等待固件上报':'Waiting for firmware';
-      if(hs)hs.textContent=zh?'等待固件上报':'Waiting for firmware';
-      if(tg){tg.className='ffTag';tg.textContent='—';}
-      head(zh?'断电免重启 · 等待':'No-reboot · waiting','');
-      return;
-    }
-    /* 没连上固件时不要断言「关闭」：本地缓存里的开/关并不代表车上状态 */
-    if(link!=='online'){
-      e.textContent=zh?'未连接固件 · 状态未知':'Firmware not reachable · state unknown';
-      if(hs)hs.textContent=zh?'未连接固件':'Firmware offline';
-      if(tg){tg.className='ffTag';tg.textContent='—';}
-      head(zh?'免重启 · 未连接':'No-reboot · offline','warn');
-      return;
-    }
-    var txt, tagTxt, tagCls, short;
-    if(!o.enabled){
-      txt=zh?'关闭 · 上电后仍需手动重启一次车机':'Off · one touchscreen restart is still needed after each power-up';
-      short=zh?'已关闭 · 车机可能重启一次':'Off · screen may restart once';
-      tagTxt=zh?'关闭':'OFF'; tagCls='ffTag';
-      head(zh?'免重启 · 已关闭':'No-reboot · off','');
-    }else if(!o.prereq){
-      txt=zh?'已开启 · 需同时打开「被封车辆」与「TLSSC 恢复」才会补发':'On · needs Banned Car + TLSSC Restore before it replays';
-      short=zh?'缺前提 · 需开启被封车辆恢复':'Needs Banned Car + TLSSC Restore';
-      tagTxt=zh?'缺前提':'NEEDS SETUP'; tagCls='ffTag p4no';
-      head(zh?'免重启 · 缺前提':'No-reboot · setup needed','warn');
-    }else if(!o.cacheValid){
-      txt=zh?'已开启 · 尚无缓存帧，等车自己发出第一条 0x331':'On · no cached 0x331 yet, waiting for the first stock frame';
-      short=zh?'已开启 · 等待首帧':'On · waiting for first frame';
-      tagTxt=zh?'待首帧':'WAIT FRAME'; tagCls='ffTag lvB';
-      head(zh?'免重启 · 待首帧':'No-reboot · waiting','warn');
-    }else if(o.stockRx>0&&o.replayOk===0){
-      txt=(zh?'车在自己发 0x331，走跟随原厂':'Vehicle sends 0x331 itself · stock follow')+(o.cacheHex?' · '+o.cacheHex:'');
-      short=zh?'工作中 · 跟随原厂':'On · stock follow';
-      tagTxt=zh?'工作中':'ARMED'; tagCls='ffTag p4have';
-      head(zh?'免重启 · 工作中':'No-reboot · active','good');
-    }else{
-      txt=(zh?'补发 ':'replay ')+o.replayOk+(zh?' 帧 · 失败 ':' ok · fail ')+o.replayFail;
-      if(o.replayBusy)txt+=(zh?' · 让位 ':' · yield ')+o.replayBusy;
-      if(o.lastErrName&&o.lastErrName!=='OK')txt+=' · '+(o.lastErrName==='TX-busy'?(zh?'TX 锁忙':'TX busy'):o.lastErrName);
-      if(o.cacheHex)txt+=' · '+o.cacheHex;
-      short=zh?'工作中 · 已铺补丁':'On · patch on the bus';
-      tagTxt=zh?'工作中':'ARMED'; tagCls='ffTag p4have';
-      head(zh?'免重启 · 工作中':'No-reboot · active','good');
-    }
-    e.textContent=txt;
-    if(hs)hs.textContent=short;
-    if(tg){tg.className=tagCls;tg.textContent=tagTxt;}
-  }
-  /* 首页和设置页都可能显示这一项：只要状态行可见就轻量轮询。 */
-  function eapNrPoll(on){
-    if(!on||eapTimer)return;
-    eapTimer=setInterval(function(){
-      var vis=q('ffEapNrState')||q('homeEapNrSub');
-      if(!vis||!vis.offsetParent)return;
-      fetch('/api/feifan/status',{cache:'no-store'}).then(function(r){return r.json();})
-        .then(function(d){if(d&&d.eapNr)eapNrRender(d.eapNr);}).catch(function(){});
-    },2000);
-  }
 
   /* 灯光功能（作者 v3.35.6「灯光功能」整页）。
      四项状态全部来自 /api/lighting/stats；写入走 /api/lighting/update。
@@ -3496,308 +3143,6 @@ setTimeout(()=>{try{window.ffProbe&&window.ffProbe()}catch(e){}},1500);
   window.updateLighting=updateLighting;
   /* 就绪后拉一次：保证进面板前控件已解除 disabled（轮询只在面板打开时跑） */
   if(document.getElementById('lightingAp'))fetchLighting().catch(function(){});
-
-  /* ------------------------------------------------ live data widgets */
-  function setData(id,html){var e=q(id);if(e)e.innerHTML=html;}
-  function getJSON(url){
-    return fetch(url,{cache:'no-store'}).then(function(r){
-      if(!r.ok)throw 0;return r.json();
-    });
-  }
-  var TYRE=['Front left','Front right','Rear left','Rear right'];
-
-  function loadBody(){
-    setData('ffBodyState','<span class="ffDim">Reading…</span>');
-    getJSON('/api/feifan/gauge').then(function(d){
-      var c='<div class="ffKV"><em>Central lock</em><span>'+
-        (d.locked?'<span class="ffDot"></span>Locked':'<span class="ffDot warn"></span>Unlocked')+'</span></div>';
-      c+='<div class="ffKV"><em>Front trunk</em><span>'+(d.frunk?'Open':'Closed')+'</span></div>';
-      c+='<div class="ffKV"><em>Trunk</em><span>'+(d.trunk?'Open':'Closed')+'</span></div>';
-      c+='<div class="ffCells" style="margin-top:9px">';
-      for(var i=0;i<4;i++){
-        c+='<div class="ffCell"><b>'+TYRE[i]+'</b><i>'+(d.doors&&d.doors[i]?'Open':'Closed')+'</i></div>';
-      }
-      setData('ffBodyState',c+'</div>');
-    }).catch(function(){setData('ffBodyState','<span class="ffDim">'+(isZh()?'等待固件更新 · 车身状态解码未实现':'Awaits firmware · body decode not implemented')+'</span>');});
-  }
-
-  function loadTpms(){
-    setData('ffTpms','<span class="ffDim">Reading…</span>');
-    getJSON('/api/feifan/gauge').then(function(d){
-      var t=d.tpms||[],c='<div class="ffCells">';
-      for(var i=0;i<4;i++){
-        var w=t[i]||{};
-        c+='<div class="ffCell"><b>'+TYRE[i]+'</b><i>'+
-          (w.bar!=null?Number(w.bar).toFixed(1)+' bar':'—')+'</i><i>'+
-          (w.temp!=null?w.temp+' ℃':'—')+'</i></div>';
-      }
-      setData('ffTpms',c+'</div>');
-    }).catch(function(){setData('ffTpms','<span class="ffDim">'+(isZh()?'等待固件更新 · 0x5D9 胎压未解码':'Awaits firmware · 0x5D9 TPMS not decoded')+'</span>');});
-  }
-
-  var RANGE={1:[2,3],2:[3,5],3:[5,10],4:[10,15],5:[15,20],6:[20,25],7:[25,30],8:[30,35],15:[30,30]};
-  function loadCycle(){
-    var time=parseInt(val('a1g'),10);if(!RANGE[time])time=3;
-    var seg=RANGE[time],lo=seg[0],hi=seg[1];
-    var rand=val('a1f')==='1';
-    var delay=rand?lo+(hi-lo)*Math.random():(lo+hi)/2;
-    var lr=val('a1j');lr=lr==null?'0':lr;
-    var pick=lr;
-    if(lr==='2')pick=(Date.now()%2)?'1':'0';
-    if(lr==='3')pick=Math.random()<0.5?'0':'1';
-    var jj=val('a1i');jj=jj==null?'0':jj;
-    var swap=jj==='1'||(jj==='3'&&Math.random()<0.5);
-    var jg=parseInt(val('a1h'),10);if(!(jg>=1&&jg<=10))jg=10;
-    var c='<div class="ffKV"><em>Next delay</em><span>'+delay.toFixed(1)+' s</span></div>';
-    c+='<div class="ffKV"><em>Wheel</em><span>'+(pick==='1'?'Right wheel':'Left wheel')+'</span></div>';
-    c+='<div class="ffKV"><em>Order</em><span>'+(swap?'↓ ↑':'↑ ↓')+'</span></div>';
-    c+='<div class="ffKV"><em>Gap</em><span>'+(jg*100)+' ms</span></div>';
-    c+='<div class="ffKV"><em>Keys</em><span class="ffMono">'+(pick==='1'?'146 · 147':'141 · 142')+'</span></div>';
-    setData('ffCycle',c);
-  }
-
-  function loadQuick(){
-    setData('ffQuickBlob','<span class="ffDim">Reading…</span>');
-    getJSON('/api/feifan/blob?name=quick').then(function(d){
-      var len=d.len||0,hex=d.hex||'';
-      var c='<div class="ffKV"><em>Blob size</em><span>'+len+' / 256 B</span></div>';
-      if(len)c+='<div class="ffMono" style="margin-top:6px">'+hex.slice(0,48)+' …</div>';
-      else if(d.pending)c+='<span class="ffDim">'+(isZh()?'等待固件更新 · 尚未抓到模块 0xAB 回包':'Awaits firmware · no module 0xAB reply captured')+'</span>';
-      else c+='<span class="ffDim">No 256 B reply yet. The module answers CMD 0xAB only after a full block arrives.</span>';
-      setData('ffQuickBlob',c);
-    }).catch(function(){setData('ffQuickBlob','<span class="ffDim">Blob endpoint unavailable.</span>');});
-  }
-
-  function loadConfig(){
-    setData('ffCfgBytes','<span class="ffDim">Reading…</span>');
-    getJSON('/api/feifan/blob?name=config').then(function(d){
-      var hex=d.hex||'',n=d.len||Math.round(hex.length/3);
-      var c='<div class="ffKV"><em>Size</em><span>'+n+' B</span></div>';
-      for(var i=0;i<hex.length;i+=36)c+='<div class="ffMono">'+hex.slice(i,i+36)+'</div>';
-      if(d.pending)c+='<div class="softNote">'+(isZh()?'等待固件更新 · 模块配置块尚未接入':'Awaits firmware · module config block not wired')+'</div>';
-      setData('ffCfgBytes',c);
-    }).catch(function(){setData('ffCfgBytes','<span class="ffDim">Config read failed.</span>');});
-  }
-
-  function exportState(){
-    try{
-      var body=JSON.stringify({v:1,at:new Date().toISOString(),state:state},null,1);
-      var blob=new Blob([body],{type:'application/json'});
-      var a=document.createElement('a');
-      a.href=URL.createObjectURL(blob);
-      a.download='p4can-feifan.json';
-      document.body.appendChild(a);a.click();
-      setTimeout(function(){URL.revokeObjectURL(a.href);if(a.parentNode)a.parentNode.removeChild(a);},900);
-      setData('ffBackup','<span class="ffDim">Exported</span>');
-    }catch(e){setData('ffBackup','<span class="ffDim">Export failed.</span>');}
-  }
-
-  function importState(file){
-    var rd=new FileReader();
-    rd.onload=function(){
-      try{
-        var j=JSON.parse(rd.result),s=j.state||j,n=0,k;
-        for(k in s){if(Object.prototype.hasOwnProperty.call(s,k)){state[k]=s[k];n++;}}
-        save();render();
-        setData('ffBackup','<span class="ffDim">Imported</span>');
-      }catch(e){setData('ffBackup','<span class="ffDim">Not a valid backup file.</span>');}
-    };
-    rd.readAsText(file);
-  }
-
-  function loadPanel(panelId){
-    var p=q(panelId);if(!p)return;
-    p.querySelectorAll('[data-ff-load]').forEach(function(b){
-      if(b.dataset.done==='1')return;
-      if(b.dataset.ffLoad==='export')return;
-      b.dataset.done='1';b.click();
-    });
-  }
-
-  /* 写设置：后端回什么就显示什么。applied 才算生效，stored 一律标等待/需模块。 */
-  var lastWrite={};
-  function push(id,v){
-    if(link!=='online')return;
-    try{
-      fetch('/api/feifan/config',{method:'POST',headers:{'Content-Type':'application/json'},
-        body:JSON.stringify({id:id,value:v})}).then(function(r){
-          return r.json().then(function(d){return {ok:r.ok,d:d};});
-        }).then(function(o){
-          var d=o.d||{};
-          lastWrite[id]=d;
-          if(o.ok&&d.effect==='applied'){
-            effects[id]=1;noteWrite(true,id);markPending();
-          }else{
-            delete effects[id];noteWrite(false,id);markPending();
-            /* 只有装了模块且链路已启用时，才在首次写入时拉起连接。
-               无模块设备不扫描，避免白耗资源与误导性回执。 */
-            if(FF_MOD[id]&&!FF_NATIVE[id]&&!noModule&&modState&&modState.enabled)linkModule();
-          }
-        }).catch(function(){});
-    }catch(e){}
-  }
-  /* 模块链路：网页侧只管开关和状态，真正的扫描/连接在固件 tsl_ble.h 里 */
-  function linkModule(){
-    try{fetch('/api/feifan/module',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:'{"on":true}'}).then(function(r){return r.json();}).then(function(d){
-        if(d&&d.state)modState=d;
-      }).catch(function(){});}catch(e){}
-  }
-  function set(id,v){state[id]=v;save();render();push(id,v);}
-
-  document.addEventListener('change',function(e){
-    var el=e.target;
-    if(!el||!el.dataset||!el.dataset.ff)return;
-    set(el.dataset.ff,el.checked?1:0);
-    /* TLSSC 免重启：写入后立刻用固件真值回填状态行，顺带开始轻量轮询 */
-    if(el.dataset.ff==='eapNr'){
-      setTimeout(function(){
-        fetch('/api/feifan/status',{cache:'no-store'}).then(function(r){return r.json();})
-          .then(function(d){
-            if(d&&d.eapNr){eapNrRender(d.eapNr);eapNrPoll(!!d.eapNr.enabled);}
-          }).catch(function(){});
-      },400);
-    }
-  });
-  document.addEventListener('click',function(e){
-    var el=e.target;
-    while(el&&el!==document.body){
-      if(el.dataset&&el.dataset.ffSeg){set(el.dataset.ffSeg,el.dataset.v);return;}
-      if(el.dataset&&el.dataset.ffAct){
-        if(el.dataset.ffAct==='q1c'){svcSend(el);return;}
-        var code=el.dataset.v;
-        if(el.dataset.arm==='1'){
-          if(el.dataset.armed!=='1'){
-            el.dataset.armed='1';el.classList.add('armed');el.textContent='Confirm';
-            setTimeout(function(){
-              if(el.dataset.armed==='1'){el.dataset.armed='0';el.classList.remove('armed');el.textContent='Enter';}
-            },2800);
-            return;
-          }
-          el.dataset.armed='0';el.classList.remove('armed');el.textContent='Enter';
-        }
-        sendAction(el.dataset.ffAct,code);
-        el.classList.add('on');
-        setTimeout(function(){el.classList.remove('on');},600);
-        return;
-      }
-      el=el.parentNode;
-    }
-  },true);
-
-  document.addEventListener('click',function(e){
-    var b=e.target;
-    while(b&&b!==document.body&&!(b.dataset&&b.dataset.ffQ))b=b.parentNode;
-    if(!b||b===document.body)return;
-    var id=b.dataset.ffQ,code=b.dataset.v,off=b.dataset.off;
-    var name=lblOf(b);
-    if(off){
-      var on=!on_(id);
-      if(on&&b.dataset.arm!=='1'){
-        b.dataset.arm='1';b.classList.add('armed');
-        qs('arm');
-        setTimeout(function(){
-          if(b.dataset.arm==='1'){b.dataset.arm='0';b.classList.remove('armed');qs('idle');}
-        },2600);
-        return;
-      }
-      b.dataset.arm='0';b.classList.remove('armed');
-      set('q.'+id,on?1:0);
-      var ok1=sendAction(id,on?code:off);
-      qs(ok1?'sent':'local',
-         name+' · '+hex2(on?code:off)+' · '+(on?(isZh()?'开':'ON'):(isZh()?'关':'OFF')));
-      return;
-    }
-    var ok=sendAction(id,code);
-    b.classList.add('on');
-    setTimeout(function(){b.classList.remove('on');},520);
-    qs(ok?'sent':'local',name+' · '+hex2(code));
-  },false);
-
-  document.addEventListener('click',function(e){
-    var b=e.target;
-    while(b&&b!==document.body&&!(b.dataset&&b.dataset.ffLoad))b=b.parentNode;
-    if(!b||b===document.body)return;
-    var k=b.dataset.ffLoad;
-    if(k==='body')loadBody();
-    else if(k==='tpms')loadTpms();
-    else if(k==='cycle')loadCycle();
-    else if(k==='quick')loadQuick();
-    else if(k==='config')loadConfig();
-    else if(k==='export')exportState();
-  },false);
-
-  /* first visit to a panel auto-runs its readers once */
-  document.addEventListener('click',function(e){
-    var el=e.target;
-    while(el&&el!==document.body&&!(el.dataset&&el.dataset.panel))el=el.parentNode;
-    if(!el||el===document.body)return;
-    var pid=el.dataset.panel;
-    setTimeout(function(){loadPanel(pid);},280);
-  },false);
-
-  var fi=q('ffImport');
-  if(fi)fi.addEventListener('change',function(){
-    if(fi.files&&fi.files[0])importState(fi.files[0]);
-  });
-
-  var rb=q('ffResetBtn');
-  if(rb)rb.onclick=function(){state={};save();render();};
-
-  function probe(){
-    if(probing||link==='online')return;probing=true;
-    var ctl=typeof AbortController!=='undefined'?new AbortController():null;
-    var tm=setTimeout(function(){if(ctl)ctl.abort();},1500);
-    fetch('/api/feifan/status',{cache:'no-store',signal:ctl?ctl.signal:undefined})
-      .then(function(r){clearTimeout(tm);if(!r.ok)throw 0;return r.json();})
-      .then(function(d){
-        link='online';
-        try{dispatchEvent(new Event('ff-link-ok'))}catch(e){}
-        effects={};
-        if(d&&d.applied)for(var i=0;i<d.applied.length;i++)effects[d.applied[i]]=1;
-        if(d&&d.canOnline)canOnline=d.canOnline;
-        if(d&&d.canRx)canRx=d.canRx;
-        if(d&&d.config){for(var k in d.config){state[k]=d.config[k];}save();}
-        /* P4 原生设置的权威真值覆盖 NVS 副本：重进页面看到的是车上实况 */
-        if(d&&d.nativeConfig){for(var n in d.nativeConfig){state[n]=String(d.nativeConfig[n]);}save();}
-        /* SUPER_3CAN 移植项：开关常驻固件 RAM，重进页面用固件真值覆盖本地缓存 */
-        if(d&&d.s3Config){
-          for(var s3k in d.s3Config){
-            if(s3k==='gearState'||s3k==='speedKph'||s3k==='txOk'||s3k==='txFail'||s3k==='strobeArm'||s3k==='stalkByte'||s3k==='stalkRx')continue;
-            state[s3k]=String(d.s3Config[s3k]);
-          }
-          save();
-        }
-        /* 维护模式：0x339 单帧请求，0x284 d0 bit3 回读确认 */
-        if(d&&d.serviceConfig)svcRender(d.serviceConfig);
-        /* TLSSC 免重启：开关状态以固件 NVS 为准（这一项跨上电保持） */
-        if(d&&d.eapNr){
-          state.eapNr=d.eapNr.enabled?1:0;
-          save();
-          eapNrRender(d.eapNr);
-          eapNrPoll(!!d.eapNr.enabled);
-        }
-        /* 模块在线且读到整块配置后，以模块的实时值为准 */
-        if(d&&d.module){
-          modState=d.module;
-          noModule=!!d.moduleAbsent;
-          if(d.module.ready)for(var k2 in (d.moduleConfig||{}))state[k2]=d.moduleConfig[k2];
-          save();
-        }
-        window.FF_NO_MODULE=noModule;
-        render();
-      })
-      .catch(function(){clearTimeout(tm);link='local';render();})
-      .then(function(){probing=false;});
-  }
-  window.ffProbe=probe;
-  var nav=q('feifanNavBtn');
-  if(nav)nav.addEventListener('click',probe);
-  var srow=q('feifanSettingsRow');
-  if(srow)srow.addEventListener('click',function(){
-    if(typeof showPage==='function'){showPage('feifan');probe();}
-  });
-  render();
 })();
 </script>
 <!--P4CAN-FEIFAN-JS-END-->
@@ -4042,131 +3387,6 @@ setTimeout(()=>{try{window.ffProbe&&window.ffProbe()}catch(e){}},1500);
 
 
 <!--P4CAN-FFLOCK-JS-START-->
-<script>
-(function(){
-  if(document.querySelector('.ffScope[data-fflock]'))return;
-  var P4={"d1a":"have","d1b":"have","d1c":"have","d1d":"new","d1e":"new","d1f":"new","d2a":"new","d2b":"new","d2c":"new","d2d":"new","d2e":"new","d2f":"new","d2g":"new","d2h":"new","d2i":"new","d2j":"new","d2k":"new","d3a":"new","d3b":"new","d3c":"new","d4a":"have","d4b":"have","d4c":"have","d4d":"have","l1a":"have","l1b":"have","l1c":"have","l1d":"new","l1e":"new","l1f":"new","l1g":"new","l1h":"new","l2a":"have","l2b":"have","l2c":"have","l2d":"have","l2e":"have","l2f":"have","l2g":"new","l3a":"have","l3b":"have","l3c":"have","l3d":"have","l3e":"have","l3f":"have","l3g":"have","l3h":"new","l3i":"new","l3j":"new","l3k":"new","l4a":"new","l4b":"new","l4c":"new","l4d":"new","l4e":"new","l4f":"new","l4g":"new","l4h":"new","c1a":"new","c1b":"new","c1c":"new","c1d":"new","c1e":"new","c1f":"new","b2a":"no","b2b":"no","b2c":"no","b2d":"no","b2e":"no","b2f":"ui","b2g":"have","c3a":"new","b3a":"have","a1a":"have","a1b":"have","a1c":"have","a1d":"have","a1e":"have","a1f":"have","a1g":"have","a1h":"have","a1i":"have","a1j":"have","a1k":"have","a1l":"new","a2a":"new","a2b":"ui","a2d":"new","a2e":"have","a2f":"have","a2g":"have","a2h":"have","a2i":"have","a2j":"have","a3a":"have","a3b":"have","a3c":"new","a3d":"have","a3e":"have","a4a":"no","a4b":"ui","a4c":"new","a4d":"new","a4e":"new","a4f":"have","a4g":"new","a4h":"ui","b1a":"new","b1b":"no","b1c":"new","b1d":"have","b1e":"have","b1f":"have","b5a":"have","b5b":"have","b5c":"have","b5d":"have","b5e":"have","b4a":"ui","b4b":"new","b4c":"new","h1a":"have","h1b":"ui","h1c":"new","h2a":"have","h2b":"new","h2c":"have","h3a":"ui","h3b":"new","h3c":"have","s1a":"ui","s1b":"ui","s1c":"ui","s1d":"ui","s2a":"ui","s2b":"new","s2c":"new","s2d":"new","s2e":"have","s3a":"no","s3b":"have"};
-  var scopes=[].slice.call(document.querySelectorAll('.ffScope'));
-  if(!scopes.length)return;
-  scopes.forEach(function(s){s.setAttribute('data-fflock','1');});
-  function isZh(){try{return localStorage.getItem('p4canLang')!=='en';}catch(e){return true;}}
-  /* 分档文案由本脚本动态写入，词表补丁跟进不到，所以自带中英双串。
-     旧口径把 61 个 have 全算「可用」，其中 45 个其实要走外挂模块，
-     没装模块时是死链路，必须单列并锁定。 */
-  var T={zh:{native:'P4 原生',ui:'本地 UI',mod:'需模块',modOn:'模块',need:'需新增',pending:'待固件',no:'不可达',all:'全部',only:'仅看可用',
-             lMod:'需 TSL 模块',lNeed:'需固件实现',lPend:'待固件接入',lNo:'物理不可达'},
-         en:{native:'P4 native',ui:'Local UI',mod:'Needs module',modOn:'Module',need:'To build',pending:'Pending',no:'Unreachable',all:'All',only:'Usable',
-             lMod:'needs TSL module',lNeed:'needs firmware',lPend:'awaiting firmware hook',lNo:'physically unreachable'}};
-
-  var NAT=window.FF_NATIVE_SET||{}, MOD=window.FF_MOD_SET||{};
-  /* 只统计「更多功能」自己的面板，别把 LAB / 设置里的行算进来 */
-  var rows=[].slice.call(document.querySelectorAll('.panel.ffScope .listrow'));
-  var S={native:0,ui:0,mod:0,need:0,pending:0,no:0};
-
-  /* 每行只归一类：先看真实落地通道（P4 原生 / 需模块），再看 P4 底表。
-     have 且未接原生/模块通道的归「待固件」，不再冒充可用。 */
-  function classify(row){
-    var ctl=row.querySelector('[data-ff],[data-ff-seg],[data-ff-act],[data-ff-read]');
-    /* 没有控件的行是状态行 / 说明行，不参与可用性统计，也不变灰 */
-    if(!ctl){
-      if(row.querySelector('.ffTag.p4new'))return 'need';
-      if(row.querySelector('.ffTag.p4no'))return 'no';
-      return null;
-    }
-    var id=ctl.getAttribute('data-ff')||ctl.getAttribute('data-ff-seg')||
-           ctl.getAttribute('data-ff-act')||ctl.getAttribute('data-ff-read');
-    var st=P4[id]||null;
-    if(row.querySelector('.ffTag.p4ui')||st==='ui')return 'ui';
-    if(NAT[id])return 'native';
-    if(MOD[id])return 'mod';
-    if(st==='no')return 'no';
-    if(st==='new')return 'need';
-    if(st==='have')return 'pending';
-    return null;
-  }
-
-  /* 探活后 moduleAbsent 可能变化，统计与锁定必须能重算，不能只在加载时算一次。 */
-  function recount(){
-    var t=T[isZh()?'zh':'en'];
-    var noMod=window.FF_NO_MODULE!==false;
-    S={native:0,ui:0,mod:0,need:0,pending:0,no:0};
-    rows.forEach(function(row){
-      var c=classify(row); if(!c)return;
-      S[c]++;
-      var usable=(c==='native'||c==='ui'||(c==='mod'&&!noMod));
-      var k=row.querySelector('.listkey');
-      if(usable){
-        row.classList.remove('ffLock');
-        row.removeAttribute('aria-disabled');
-        if(k)k.removeAttribute('data-fflock');
-        if(c==='mod')[].slice.call(row.querySelectorAll('input,button,select')).forEach(function(el){el.disabled=false;});
-        return;
-      }
-      row.classList.add('ffLock');
-      row.setAttribute('aria-disabled','true');
-      /* 需模块行已由 FEIFAN-JS 挂了「需模块」标签，这里只负责隐藏，不叠角标。 */
-      if(c==='mod'){if(k)k.removeAttribute('data-fflock');return;}
-      if(k)k.setAttribute('data-fflock',c==='need'?t.lNeed:c==='pending'?t.lPend:t.lNo);
-      [].slice.call(row.querySelectorAll('input,button,select')).forEach(function(el){el.disabled=true;});
-    });
-  }
-
-  var page=document.querySelector('.page.ffScope')||scopes[0];
-  var host=page.querySelector('.ffSrc')||page.querySelector('.pageSub');
-  var bar=document.createElement('div');
-  bar.className='ffStats';
-  if(host&&host.parentNode===page)page.insertBefore(bar,host.nextSibling);else page.appendChild(bar);
-
-  function syncSections(){
-    var on=scopes.some(function(s){return s.classList.contains('ffOnlyUsable');});
-    [].slice.call(document.querySelectorAll('.panel.ffScope')).forEach(function(p){
-      [].slice.call(p.querySelectorAll('.sectionhead')).forEach(function(h){
-        var card=h.nextElementSibling; if(!card)return;
-        var total=card.querySelectorAll('.listrow').length,
-            hidden=card.querySelectorAll('.listrow.ffLock').length;
-        var empty=on&&total>0&&hidden===total;
-        h.classList.toggle('ffHide',empty); card.classList.toggle('ffHide',empty);
-      });
-    });
-  }
-  function paint(){
-    var t=T[isZh()?'zh':'en'];
-    var noMod=window.FF_NO_MODULE!==false;
-    /* 页面只保留能落地的项，所以这里只渲染非零档；全可用时就是
-       「N P4 原生 · M 本地 UI」，不再出现需新增 / 不可达这类空药丸。 */
-    var pills='';
-    if(S.native)pills+='<span class="ffStatPill ok"><b>'+S.native+'</b>'+t.native+'</span>';
-    if(S.ui)pills+='<span class="ffStatPill"><b>'+S.ui+'</b>'+t.ui+'</span>';
-    if(S.mod)pills+='<span class="ffStatPill mod"><b>'+S.mod+'</b>'+(noMod?t.mod:t.modOn)+'</span>';
-    if(S.need)pills+='<span class="ffStatPill new"><b>'+S.need+'</b>'+t.need+'</span>';
-    if(S.pending)pills+='<span class="ffStatPill pending"><b>'+S.pending+'</b>'+t.pending+'</span>';
-    if(S.no)pills+='<span class="ffStatPill no"><b>'+S.no+'</b>'+t.no+'</span>';
-    var total=S.native+S.ui+S.mod+S.need+S.pending+S.no;
-    pills+='<span class="ffFilter"><span class="ffStatPill"><b>'+total+'</b>'+(isZh()?'项可用':'usable')+'</span></span>';
-    bar.innerHTML=pills;
-    var cur=scopes[0].classList.contains('ffOnlyUsable')?'only':'all';
-    bar.querySelectorAll('[data-ff-filter]').forEach(function(b){
-      b.setAttribute('aria-pressed', b.getAttribute('data-ff-filter')===cur?'true':'false');
-    });
-    syncSections();
-  }
-  bar.addEventListener('click',function(e){
-    var b=e.target.closest('[data-ff-filter]'); if(!b)return;
-    var on=b.getAttribute('data-ff-filter')==='only';
-    scopes.forEach(function(s){s.classList.toggle('ffOnlyUsable',on);});
-    paint();
-  });
-  var rcTimer=null;
-  function scheduleRecount(){clearTimeout(rcTimer);rcTimer=setTimeout(function(){recount();paint();},60);}
-  window.addEventListener('ff-link-ok',scheduleRecount);
-  window.addEventListener('ff-render',scheduleRecount);
-  document.addEventListener('click',function(e){
-    if(e.target.closest&&e.target.closest('[data-lang-choice]'))setTimeout(function(){recount();paint();},60);
-  });
-  recount();
-  paint();
-})();
-</script>
 <!--P4CAN-FFLOCK-JS-END-->
 <script id="P4CAN_TOGGLE_HELP">
 (function(){
@@ -4567,4 +3787,125 @@ setTimeout(()=>{try{window.ffProbe&&window.ffProbe()}catch(e){}},1500);
 })();
 </script>
 <!--P4CAN-OTA-JS-END-->
+<script>
+(function(){
+  /* 断电免重启（No-Reboot Power-Up）开关与状态。
+     原先由「更多功能」页的 IIFE 驱动，读 /api/feifan/status；
+     More 页移除后改接 /api/service-mode/stats（同一份 eapNr 字段），
+     写入走 /api/service-mode/eapnr。 */
+  function q(id){return document.getElementById(id);}
+  function isZh(){try{return localStorage.getItem('p4canLang')!=='en';}catch(e){return true;}}
+  var eapTimer=null, eapLink='local', eapBusy=false;
+
+  function eapNrRender(o){
+    var e=q('ffEapNrState'), tg=q('ffEapNrTag'), hs=q('homeEapNrSub'); if(!e)return;
+    var zh=isZh(), hd=q('headerEapNr'), ht=q('headerEapNrText');
+    function head(t,c){if(ht)ht.textContent=t;if(hd)hd.className='nrStat'+(c?' '+c:'');}
+    if(!o){
+      e.textContent=zh?'等待固件上报':'Waiting for firmware';
+      if(hs)hs.textContent=zh?'等待固件上报':'Waiting for firmware';
+      if(tg){tg.className='ffTag';tg.textContent='—';}
+      head(zh?'断电免重启 · 等待':'No-reboot · waiting','');
+      return;
+    }
+    /* 没连上固件时不要断言「关闭」：本地缓存里的开/关并不代表车上状态 */
+    if(link!=='online'){
+      e.textContent=zh?'未连接固件 · 状态未知':'Firmware not reachable · state unknown';
+      if(hs)hs.textContent=zh?'未连接固件':'Firmware offline';
+      if(tg){tg.className='ffTag';tg.textContent='—';}
+      head(zh?'免重启 · 未连接':'No-reboot · offline','warn');
+      return;
+    }
+    var txt, tagTxt, tagCls, short;
+    if(!o.enabled){
+      txt=zh?'关闭 · 上电后仍需手动重启一次车机':'Off · one touchscreen restart is still needed after each power-up';
+      short=zh?'已关闭 · 车机可能重启一次':'Off · screen may restart once';
+      tagTxt=zh?'关闭':'OFF'; tagCls='ffTag';
+      head(zh?'免重启 · 已关闭':'No-reboot · off','');
+    }else if(!o.prereq){
+      txt=zh?'已开启 · 需同时打开「被封车辆」与「TLSSC 恢复」才会补发':'On · needs Banned Car + TLSSC Restore before it replays';
+      short=zh?'缺前提 · 需开启被封车辆恢复':'Needs Banned Car + TLSSC Restore';
+      tagTxt=zh?'缺前提':'NEEDS SETUP'; tagCls='ffTag p4no';
+      head(zh?'免重启 · 缺前提':'No-reboot · setup needed','warn');
+    }else if(!o.cacheValid){
+      txt=zh?'已开启 · 尚无缓存帧，等车自己发出第一条 0x331':'On · no cached 0x331 yet, waiting for the first stock frame';
+      short=zh?'已开启 · 等待首帧':'On · waiting for first frame';
+      tagTxt=zh?'待首帧':'WAIT FRAME'; tagCls='ffTag lvB';
+      head(zh?'免重启 · 待首帧':'No-reboot · waiting','warn');
+    }else if(o.stockRx>0&&o.replayOk===0){
+      txt=(zh?'车在自己发 0x331，走跟随原厂':'Vehicle sends 0x331 itself · stock follow')+(o.cacheHex?' · '+o.cacheHex:'');
+      short=zh?'工作中 · 跟随原厂':'On · stock follow';
+      tagTxt=zh?'工作中':'ARMED'; tagCls='ffTag p4have';
+      head(zh?'免重启 · 工作中':'No-reboot · active','good');
+    }else{
+      txt=(zh?'补发 ':'replay ')+o.replayOk+(zh?' 帧 · 失败 ':' ok · fail ')+o.replayFail;
+      if(o.replayBusy)txt+=(zh?' · 让位 ':' · yield ')+o.replayBusy;
+      if(o.lastErrName&&o.lastErrName!=='OK')txt+=' · '+(o.lastErrName==='TX-busy'?(zh?'TX 锁忙':'TX busy'):o.lastErrName);
+      if(o.cacheHex)txt+=' · '+o.cacheHex;
+      short=zh?'工作中 · 已铺补丁':'On · patch on the bus';
+      tagTxt=zh?'工作中':'ARMED'; tagCls='ffTag p4have';
+      head(zh?'免重启 · 工作中':'No-reboot · active','good');
+    }
+    e.textContent=txt;
+    if(hs)hs.textContent=short;
+    if(tg){tg.className=tagCls;tg.textContent=tagTxt;}
+  }
+
+  function eapNrSetLink(v){eapLink=v;}
+
+  function eapNrFetch(){
+    return fetch('/api/service-mode/stats',{cache:'no-store'}).then(function(r){
+      if(!r.ok)throw new Error('HTTP '+r.status);
+      return r.json();
+    }).then(function(d){
+      eapNrSetLink('online');
+      if(d&&d.eapNr)eapNrRender(d.eapNr);
+      return d;
+    }).catch(function(e){
+      eapNrSetLink('offline');
+      eapNrRender(null);
+      throw e;
+    });
+  }
+
+  /* 开关：只有确认固件在线才允许写，避免把本地缓存当成车上状态。 */
+  function eapNrToggle(on){
+    if(eapBusy)return;
+    eapBusy=true;
+    fetch('/api/service-mode/eapnr?enabled='+(on?1:0),{method:'POST'})
+      .then(function(r){return r.json().catch(function(){return {};}).then(function(b){return {ok:r.ok,body:b};});})
+      .then(function(res){
+        if(!res.ok){
+          var code=res.body&&res.body.error;
+          var e=q('ffEapNrState');
+          if(e)e.textContent=(isZh()?'保存失败 · ':'Save failed · ')+(code||'unknown');
+          return eapNrFetch().catch(function(){});
+        }
+        return eapNrFetch().catch(function(){});
+      })
+      .catch(function(){return eapNrFetch().catch(function(){});})
+      .then(function(){eapBusy=false;});
+  }
+
+  function eapNrPoll(on){
+    if(!on){if(eapTimer){clearInterval(eapTimer);eapTimer=null;}return;}
+    if(eapTimer)return;
+    eapTimer=setInterval(function(){
+      if(document.hidden)return;
+      eapNrFetch().catch(function(){});
+    },2000);
+  }
+
+  var tg=q('ff_eapNr');
+  if(tg){
+    tg.addEventListener('change',function(){eapNrToggle(tg.checked);});
+  }
+
+  /* 状态行可见时才轮询；首页胶囊与设置页共用同一份数据。 */
+  eapNrFetch().catch(function(){});
+  eapNrPoll(true);
+  window.eapNrRefresh=eapNrFetch;
+})();
+</script>
+
 </body></html>
