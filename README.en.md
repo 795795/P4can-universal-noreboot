@@ -2,13 +2,19 @@
 
 **v3.35.3-summon-noreboot** · English | [简体中文](README.md)
 
-A **CAN bus unlock firmware** for Tesla vehicles, flashed onto a Waveshare ESP32-P4-WIFI6 (3×TWAI) board. It reads, rewrites and re-transmits specific frames on the vehicle CAN bus to enable **unlimited-range summon** and **TLSSC / summon unlock**, and it fixes the **repeated head-unit reboots** the stock firmware causes once installed in a car.
+A **research firmware for the Tesla CAN bus protocol**, flashed onto a Waveshare ESP32-P4-WIFI6 (3×TWAI) board. It reads, rewrites and re-transmits specific frames on a CAN bus to enable **unlimited-range summon** and **TLSSC / summon unlock**, and it fixes the **repeated head-unit reboots** the stock firmware causes in a vehicle environment.
 
 Built on the upstream [P4can-universal-unlock](https://github.com/06066060606060/P4can-universal-unlock) v3.35.3 baseline with **every native feature retained** — this is purely additive.
 
-> ⚠️ **Hardware requirement**: **32 MB Flash REV3 boards only**. Flashing a 16 MB or REV1 board will brick it and require USB recovery.
+> ### ⚠️ Important notice
+>
+> - **For learning and exchange only.** This project is a technical demonstration for CAN bus protocol research; it does not provide any form of real-vehicle modification guide.
+> - **Not affiliated with Tesla, Inc.** This is an independent third-party open-source work — not an official Tesla product, and not authorised, sponsored or endorsed by Tesla. Vehicle and frame names are used for technical description only; the respective trademarks belong to their owners.
+> - **Must not be connected to any real vehicle wiring.** This firmware is limited to research and verification on development boards, standalone benches and CAN analysers — **non-vehicle environments only**. Connecting it to the CAN bus, vehicle wiring or OBD port of any real vehicle is prohibited.
+>
+> See the full [Disclaimer](#disclaimer) at the end of this page.
 
-> ⚠️ **Read before use**: this firmware rewrites frames on the vehicle CAN bus and is a high-risk modification. Please read the [Disclaimer](#disclaimer) at the end of this page first.
+> ⚠️ **Hardware requirement**: **32 MB Flash REV3 boards only**. Flashing a 16 MB or REV1 board will brick it and require USB recovery.
 
 ---
 
@@ -41,7 +47,7 @@ It **rewrites the phone coordinates in `0x3DB` to the vehicle coordinates from `
 
 ### 2. No-reboot fix
 
-The stock firmware causes the **head unit to reboot repeatedly** once installed. This firmware ports a targeted fix:
+The stock firmware causes the **head unit to reboot repeatedly** in a vehicle environment. This firmware ports a targeted fix:
 
 - **Caches the vehicle `0x331` frame** and replays a corrected value at 100 ms intervals during the vehicle's quiet window
 - **Yields when the car is transmitting** — if the vehicle is sending `0x331` itself, the firmware immediately stands down and never interleaves its own frames on the bus
@@ -72,6 +78,8 @@ Some features require a valid EAP / FSD subscription.
 ## Getting started
 
 ### Step 1: Wiring
+
+> ⚠️ The pin information below is **for bench and protocol research reference only**. Per the [Important notice](#disclaimer), this firmware must not be connected to any real vehicle wiring.
 
 | Physical bus | Controller | TX | RX |
 | --- | --- | --- | --- |
@@ -147,7 +155,7 @@ This defect is invisible to API-only regression testing (both features only act 
 | No-reboot cache, replay, yield, de-duplication | ✅ Verified by bench injection |
 | **Real-vehicle CAN frames and actual summon / no-reboot behaviour** | ⚠️ **Not yet verified on a vehicle** |
 
-> Bench verification delivers synthetic frames through the same entry point as hardware RX, so every decoder and transmit gate runs the real code path — but the **transmit side is captured, not driven onto the bus**. It therefore proves that the decisions and frame contents are correct; it **does not prove the physical layer** (transceivers, bit rate, termination). Confirm CAN1 / CAN3 termination before installing in a car.
+> Bench verification delivers synthetic frames through the same entry point as hardware RX, so every decoder and transmit gate runs the real code path — but the **transmit side is captured, not driven onto the bus**. It therefore proves that the decisions and frame contents are correct; it **does not prove the physical layer** (transceivers, bit rate, termination). Confirm CAN1 / CAN3 termination when testing on a bench.
 
 ---
 
@@ -197,23 +205,29 @@ Before building, check whether your ESP32-P4 is **V1.X or V3.X** — picking the
 
 ## Disclaimer
 
-> This project is intended for **learning, research and personal experimentation only**. Flashing, wiring and modifying a vehicle are high-risk operations — by using this firmware you confirm that you have read and accepted every clause below.
+> This project is **for learning and exchange only**, is **not affiliated with Tesla**, and **must not be connected to any real vehicle wiring**. By using this firmware you confirm that you have read and accepted every clause below.
+
+**0. Learning only · Not affiliated with Tesla · No real-vehicle wiring**
+
+- **For learning and exchange only**: this project is a technical demonstration for CAN bus protocol research. It does not provide any form of real-vehicle modification guide, and it neither encourages nor authorises any modification.
+- **Not affiliated with Tesla**: this is an independent third-party open-source work — not an official Tesla product, and not authorised, sponsored or endorsed by Tesla. Vehicle and frame names appear for technical description only; the respective trademarks belong to their owners.
+- **Must not be connected to any real vehicle wiring**: this firmware is limited to research and verification on development boards, standalone benches and CAN analysers — **non-vehicle environments only**. Connecting it to the CAN bus, vehicle wiring or OBD port of any real vehicle is **prohibited**.
 
 **1. Use at your own risk**
 
-This firmware reads, rewrites and re-transmits frames on the vehicle CAN bus and may affect the vehicle's functions, behaviour and safety systems. All consequences — including but not limited to vehicle damage, malfunction, data loss, traffic accidents, property damage and personal injury — **are the sole responsibility of the user**. The authors and contributors accept no liability whatsoever.
+This firmware reads, rewrites and re-transmits frames on a CAN bus; improper handling even in a non-vehicle environment can damage hardware or cause loss. All consequences — including but not limited to device damage, data loss, property damage and personal injury — **are the sole responsibility of the user**. The authors and contributors accept no liability whatsoever.
 
 **2. Unlimited-range summon requires human supervision**
 
-This firmware extends summon beyond the Bluetooth / UWB range limit. During a summon the vehicle moves on its own **with nobody necessarily standing next to it**, therefore:
+This firmware extends summon beyond the Bluetooth / UWB range limit, and during a summon the vehicle moves on its own **with nobody necessarily standing next to it**. The feature is therefore **for understanding the protocol only**, and in any case:
 
-- Only use it where you have a **clear line of sight and no obstacles**, with a person supervising the whole time.
+- Only use it in an enclosed area with a **clear line of sight and no obstacles**, with a person supervising the whole time.
 - The release-to-stop behaviour depends on the phone frame arriving continuously (rewriting stops after 5 s without frames) — **do not treat it as a reliable automatic brake**.
 - Never use it on public roads, in crowded areas, on slopes, next to chargers, or anywhere else that poses a safety risk.
 
 **3. Real-vehicle behaviour is not yet verified**
 
-In this release the summon and no-reboot logic was verified on a bench by injecting frames: frame contents and decision paths were confirmed, but **the transmit side never reached a physical bus, and real-vehicle CAN traffic and actual vehicle behaviour have not been verified in a car** (see [Verification status](#verification-status)). For a first installation, use a safe location and be ready to cut power at any moment.
+In this release the summon and no-reboot logic was verified on a bench by injecting frames: frame contents and decision paths were confirmed, but **the transmit side never reached a physical bus, and real-vehicle CAN traffic and actual vehicle behaviour have not been verified in a car** (see [Verification status](#verification-status)). This project **provides no real-vehicle wiring scheme** and has never been tested on a real vehicle.
 
 **4. Warranty and compliance**
 
@@ -225,7 +239,7 @@ This project is provided "**AS IS**", without any express or implied warranty, i
 
 **6. Third-party code**
 
-This firmware contains code from upstream projects (see [Acknowledgements](#acknowledgements)); that code is provided by its own authors under its own terms, and the authors here make no guarantee as to its correctness or suitability.
+This firmware contains code from upstream projects (see [Acknowledgements](#acknowledgements)); that code is provided by its own authors under its own terms, and the authors here make no guarantee as to its correctness or suitability. The upstream projects are likewise not affiliated with Tesla.
 
 ---
 
