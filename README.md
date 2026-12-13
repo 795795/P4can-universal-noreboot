@@ -1,6 +1,6 @@
 # P4can Universal Summon
 
-**v3.35.3-summon-noreboot** · 简体中文 | [English](README.en.md)
+**v3.35.4-summon-noreboot** · 简体中文 | [English](README.en.md)
 
 一个针对特斯拉 CAN 总线协议的**研究型固件**，刷在 Waveshare ESP32-P4-WIFI6（3×TWAI）开发板上。它在 CAN 总线上读取、改写、重发特定报文，实现**无限距离召唤**与 **TLSSC / 召唤解锁**，并修复原版固件在车载环境中导致的**车机反复重启**问题。
 
@@ -103,8 +103,8 @@ Nag-killer · Advanced EAP · EU 解锁 · 召唤解锁（±85 m）· TLSSC 区�
 
 | 文件 | 用途 |
 |---|---|
-| `P4can-universal-summon-v3.35.3-REV3.X-OTA.bin` | **OTA 升级包**，在网页里直接上传，保留原有配置 |
-| `P4can-universal-summon-v3.35.3-REV3.X-FULLFLASH.merged.bin` | 32 MB 整片镜像，USB 线刷用，会清空全部数据 |
+| `P4can-universal-summon-v3.35.4-REV3.X-OTA.bin` | **OTA 升级包**，在网页里直接上传，保留原有配置 |
+| `P4can-universal-summon-v3.35.4-REV3.X-FULLFLASH.merged.bin` | 32 MB 整片镜像，USB 线刷用，会清空全部数据 |
 
 已刷过本固件的用户走 OTA 即可，页面地址是 `http://192.168.4.1/update`。
 

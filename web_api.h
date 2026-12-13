@@ -4442,6 +4442,19 @@ static void httpRoot() {
   server.sendHeader("Cache-Control", "no-store");
   server.send_P(200, "text/html", (const char*)INDEX_HTML_GZ, INDEX_HTML_GZ_LEN);
 }
+// README 让用户直接访问 /update，这里 302 到面板参数，避免 404。
+static void httpOtaRedirect() {
+  server.sendHeader("Location", "/?panel=ota");
+  server.send(302, "text/plain", "");
+}
+static void httpHeadRoot() {
+  server.sendHeader("Content-Type", "text/html");
+  server.send(200, "text/html", "");
+}
+static void httpFavicon() {
+  server.sendHeader("Cache-Control", "public, max-age=86400");
+  server.send(204, "image/x-icon", "");
+}
 static void httpAppleTouchIcon() {
   server.sendHeader("Cache-Control", "no-cache");
   server.send_P(200, "image/png", (const char*)APPLE_TOUCH_ICON, APPLE_TOUCH_ICON_LEN);
@@ -4462,7 +4475,13 @@ static void httpNagSetMode() {
     server.send(409, "application/json", "{\"ok\":false,\"error\":\"Torque NAG unavailable for current topology\"}");
     return;
   }
-  int m = server.arg("m").toInt();
+  // 只接受已实现的四种模式，避免非法值静默落到 Mode A。
+  const String mRaw = server.arg("m");
+  if (mRaw != "0" && mRaw != "1" && mRaw != "3" && mRaw != "7") {
+    server.send(400, "application/json", "{\"ok\":false,\"error\":\"invalid mode\"}");
+    return;
+  }
+  int m = mRaw.toInt();
   bool enabled, ignoreApState;
   bool pauseAtZero = false;
   uint8_t method = NAG_METHOD_DEFAULT_PURE;
@@ -5531,9 +5550,13 @@ static void httpR79ApControlUpdate() {
 
 static void httpR79Stats() { server.send(200, "application/json", r79StatsToJson()); }
 static void httpR79Update() {
-  if (server.hasArg("mode") || server.hasArg("mode2Reinject") ||
-      server.hasArg("mode2DelayMs")) {
+  // 固件固定 Mode 1：接受显式 mode=1，其余取值或 Mode 2 参数一律拒绝。
+  if (server.hasArg("mode") && server.arg("mode") != "1") {
     server.send(400, "application/json", "{\"ok\":false,\"error\":\"r79-mode-fixed-to-1\"}");
+    return;
+  }
+  if (server.hasArg("mode2Reinject") || server.hasArg("mode2DelayMs")) {
+    server.send(400, "application/json", "{\"ok\":false,\"error\":\"r79-mode2-unsupported\"}");
     return;
   }
 
@@ -6861,6 +6884,9 @@ static void webTask(void *arg) {
 #endif
 
   server.on("/", HTTP_GET, httpRoot);
+  server.on("/", HTTP_HEAD, httpHeadRoot);
+  server.on("/favicon.ico", HTTP_GET, httpFavicon);
+  server.on("/update", HTTP_GET, httpOtaRedirect);
   server.on("/apple-touch-icon.png", HTTP_GET, httpAppleTouchIcon);
   server.on("/fonts/geist-lab.woff2", HTTP_GET, httpLabGeistFont);
   server.on("/fonts/geist-mono-lab.woff2", HTTP_GET, httpLabGeistMonoFont);

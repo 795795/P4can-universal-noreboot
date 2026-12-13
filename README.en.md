@@ -1,6 +1,6 @@
 # P4can Universal Summon
 
-**v3.35.3-summon-noreboot** · English | [简体中文](README.md)
+**v3.35.4-summon-noreboot** · English | [简体中文](README.md)
 
 A **research firmware for the Tesla CAN bus protocol**, flashed onto a Waveshare ESP32-P4-WIFI6 (3×TWAI) board. It reads, rewrites and re-transmits specific frames on a CAN bus to enable **unlimited-range summon** and **TLSSC / summon unlock**, and it fixes the **repeated head-unit reboots** the stock firmware causes in a vehicle environment.
 
@@ -103,8 +103,8 @@ Download from the [`firmware/`](firmware/) directory:
 
 | File | Purpose |
 |---|---|
-| `P4can-universal-summon-v3.35.3-REV3.X-OTA.bin` | **OTA update package** — upload from the web UI, keeps existing configuration |
-| `P4can-universal-summon-v3.35.3-REV3.X-FULLFLASH.merged.bin` | 32 MB full-flash image for USB flashing, erases everything |
+| `P4can-universal-summon-v3.35.4-REV3.X-OTA.bin` | **OTA update package** — upload from the web UI, keeps existing configuration |
+| `P4can-universal-summon-v3.35.4-REV3.X-FULLFLASH.merged.bin` | 32 MB full-flash image for USB flashing, erases everything |
 
 If you already run this firmware, OTA is enough — the page is at `http://192.168.4.1/update`.
 
